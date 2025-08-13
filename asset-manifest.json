@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/mytaskWithReactVerion_2/static/css/main.82f6d5f1.css",
+    "main.js": "/mytaskWithReactVerion_2/static/js/main.926d6529.js",
+    "static/js/453.da7bfd3a.chunk.js": "/mytaskWithReactVerion_2/static/js/453.da7bfd3a.chunk.js",
+    "static/media/Cairo-Black.ttf": "/mytaskWithReactVerion_2/static/media/Cairo-Black.2f25e91c201e2b0413be.ttf",
+    "static/media/Cairo-Regular.ttf": "/mytaskWithReactVerion_2/static/media/Cairo-Regular.7f90aef7ab2eebf6a906.ttf",
+    "static/media/Cairo-Light.ttf": "/mytaskWithReactVerion_2/static/media/Cairo-Light.6600fd880fc596e317a4.ttf",
+    "index.html": "/mytaskWithReactVerion_2/index.html",
+    "main.82f6d5f1.css.map": "/mytaskWithReactVerion_2/static/css/main.82f6d5f1.css.map",
+    "main.926d6529.js.map": "/mytaskWithReactVerion_2/static/js/main.926d6529.js.map",
+    "453.da7bfd3a.chunk.js.map": "/mytaskWithReactVerion_2/static/js/453.da7bfd3a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.82f6d5f1.css",
+    "static/js/main.926d6529.js"
+  ]
+}
